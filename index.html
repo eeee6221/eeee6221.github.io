@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="黃家怡 e 的單頁個人電子名片網站，支援繁體中文、英文與深淺色主題切換。" />
+  <title>黃家怡 e | Personal Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="topbar" data-animate>
+    <a class="brand" href="#home" aria-label="黃家怡 e">
+      <span class="brand-mark">e</span>
+      <span class="brand-copy">
+        <strong>黃家怡 e</strong>
+        <small data-i18n="brandRole">互動設計師 / 前端創作者</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#works" data-i18n="navWorks">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="toolbar" aria-label="Display controls">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題" title="Theme">
+        <span id="themeIcon" aria-hidden="true">☾</span>
+      </button>
+      <div class="language-switch" role="group" aria-label="Language">
+        <button class="lang-btn active" type="button" data-lang="zh-Hant">繁</button>
+        <button class="lang-btn" type="button" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-animate data-i18n="heroEyebrow">電子名片 / 互動履歷 / 作品索引</p>
+        <h1 data-animate>
+          <span data-i18n="heroName">黃家怡</span>
+          <span class="gradient-text">nickname e</span>
+        </h1>
+        <p class="hero-lead" data-animate data-i18n="heroLead">
+          我把產品策略、視覺敘事與前端動畫揉在一起，做出像科技發表會一樣滑順、像私人筆記一樣真誠的數位體驗。
+        </p>
+        <div class="hero-actions" data-animate>
+          <a class="pill primary" href="#contact" data-i18n="heroPrimary">開始合作</a>
+          <a class="pill ghost" href="#works" data-i18n="heroSecondary">查看事蹟</a>
+        </div>
+      </div>
+
+      <div class="hero-stage" aria-label="Profile visual" data-animate>
+        <div class="orbital orbital-a"></div>
+        <div class="orbital orbital-b"></div>
+        <article class="profile-device">
+          <div class="device-top">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="portrait">
+            <svg viewBox="0 0 480 520" role="img" aria-labelledby="portraitTitle">
+              <title id="portraitTitle">女生短髮瀏海虛擬個人照</title>
+              <defs>
+                <linearGradient id="skin" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#f8d8c7" />
+                  <stop offset="100%" stop-color="#b98c78" />
+                </linearGradient>
+                <linearGradient id="jacket" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#f4d7b4" />
+                  <stop offset="48%" stop-color="#c99661" />
+                  <stop offset="100%" stop-color="#8d6242" />
+                </linearGradient>
+              </defs>
+              <rect width="480" height="520" rx="44" fill="#2b211b" />
+              <circle cx="95" cy="88" r="62" fill="#f4d7b4" opacity=".24" />
+              <circle cx="390" cy="390" r="118" fill="#b98252" opacity=".22" />
+              <path d="M92 472c13-84 78-148 156-148s143 64 156 148H92Z" fill="url(#jacket)" />
+              <path d="M189 318c7 44 112 44 119 0l-14-74h-91l-14 74Z" fill="url(#skin)" />
+              <path d="M135 180c0-86 48-140 117-140 70 0 117 54 117 140 0 95-46 148-117 148-70 0-117-53-117-148Z" fill="#2f211b" />
+              <path d="M157 180c0-69 37-112 95-112s95 43 95 112c0 82-39 131-95 131s-95-49-95-131Z" fill="url(#skin)" />
+              <path d="M139 177c7-88 54-137 114-137 62 0 106 48 113 137-23-13-45-36-58-67-38 29-93 50-169 67Z" fill="#2f211b" />
+              <path d="M173 112c17-42 55-68 98-64 49 4 82 35 94 94-54-11-112-22-192-30Z" fill="#2f211b" />
+              <path d="M168 139c22-36 69-63 135-52 3 34-10 58-38 72-31 15-69 8-97-20Z" fill="#3a281f" opacity=".72" />
+              <path d="M165 135c19-34 47-52 82-54-3 41-24 67-63 79-10 3-18-11-19-25Z" fill="#3a281f" />
+              <path d="M220 91c9 42-3 72-35 91" fill="none" stroke="#4a3428" stroke-width="14" stroke-linecap="round" />
+              <path d="M264 86c-4 43 13 73 52 92" fill="none" stroke="#4a3428" stroke-width="14" stroke-linecap="round" />
+              <path d="M172 301c-28-23-42-60-39-116 16 23 27 58 34 105" fill="#2f211b" />
+              <path d="M332 302c29-24 43-62 39-118-16 24-28 60-35 106" fill="#2f211b" />
+              <circle cx="215" cy="196" r="8" fill="#221711" />
+              <circle cx="289" cy="196" r="8" fill="#221711" />
+              <path d="M202 176c18-9 35-9 51 0" fill="none" stroke="#5b4031" stroke-width="7" stroke-linecap="round" opacity=".55" />
+              <path d="M270 176c18-9 35-9 51 0" fill="none" stroke="#5b4031" stroke-width="7" stroke-linecap="round" opacity=".55" />
+              <path d="M227 247c21 19 48 19 69 0" fill="none" stroke="#7b4c48" stroke-width="8" stroke-linecap="round" />
+              <circle cx="190" cy="226" r="18" fill="#d98d7d" opacity=".2" />
+              <circle cx="314" cy="226" r="18" fill="#d98d7d" opacity=".2" />
+              <path d="M106 354c38 40 82 61 130 61 58 0 107-28 149-78" fill="none" stroke="#fff" stroke-width="3" opacity=".32" />
+              <path d="M56 104 91 70l34 34-34 34-35-34Z" fill="#fff" opacity=".18" />
+              <path d="M358 103h73v73h-73z" fill="#fff" opacity=".14" />
+            </svg>
+          </div>
+          <div class="device-caption">
+            <span data-i18n="deviceCaption">虛構角色檔案</span>
+            <strong>e-09 / Taiwan</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="metrics band" aria-label="Quick facts">
+      <article data-animate>
+        <strong data-count="42">0</strong>
+        <span data-i18n="metricOne">完成專案</span>
+      </article>
+      <article data-animate>
+        <strong data-count="18">0</strong>
+        <span data-i18n="metricTwo">國際獎項入圍</span>
+      </article>
+      <article data-animate>
+        <strong data-count="96">0</strong>
+        <span data-i18n="metricThree">平均滿意度</span>
+      </article>
+      <article data-animate>
+        <strong data-count="7">0</strong>
+        <span data-i18n="metricFour">年跨域經驗</span>
+      </article>
+    </section>
+
+    <section class="section split" id="about">
+      <div class="section-heading" data-animate>
+        <span class="section-kicker">01</span>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+      </div>
+      <div class="about-panel" data-animate>
+        <p data-i18n="aboutBody">
+          家怡是一位喜歡奶茶色、柔和光影與互動網站的創作者，白天拆解使用者旅程，晚上把聲音、光影與介面變成可以互動的故事。她相信好的網站不只要漂亮，還要讓每一次滑動都有理由。
+        </p>
+        <div class="interest-chips">
+          <span data-i18n="chipOne">生成藝術</span>
+          <span data-i18n="chipTwo">咖啡風味地圖</span>
+          <span data-i18n="chipThree">城市夜拍</span>
+          <span data-i18n="chipFour">產品策略</span>
+          <span data-i18n="chipFive">動態字體</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="works">
+      <div class="section-heading centered" data-animate>
+        <span class="section-kicker">02</span>
+        <h2 data-i18n="worksTitle">關於我 - 事蹟</h2>
+        <p data-i18n="worksIntro">以下皆為示範用的虛擬資料，用來展示個人品牌、作品節奏與動態內容呈現。</p>
+      </div>
+
+      <div class="story-grid">
+        <article class="story-card tall" data-animate>
+          <span class="tag">2026</span>
+          <h3 data-i18n="storyOneTitle">設計 Future Desk 智慧工作站體驗</h3>
+          <p data-i18n="storyOneBody">從研究、資訊架構到高擬真原型，用 6 週完成一套含手勢控制、語音摘要與情境燈光的概念產品。</p>
+        </article>
+        <article class="story-card vivid" data-animate>
+          <span class="tag">Motion</span>
+          <h3 data-i18n="storyTwoTitle">打造 120 個可重用微互動</h3>
+          <p data-i18n="storyTwoBody">把按鈕、卡片、切換器、資料圖表全部動起來，讓品牌的速度感能被使用者真的感覺到。</p>
+        </article>
+        <article class="story-card" data-animate>
+          <span class="tag">Brand</span>
+          <h3 data-i18n="storyThreeTitle">刷新獨立音樂平台識別</h3>
+          <p data-i18n="storyThreeBody">用高反差色彩、可變字體與聲波圖形建立品牌系統，首月會員轉換提升 31%。</p>
+        </article>
+        <article class="story-card dark" data-animate>
+          <span class="tag">XR</span>
+          <h3 data-i18n="storyFourTitle">策劃沉浸式虛擬展間</h3>
+          <p data-i18n="storyFourBody">將 3D 展品、滑動敘事與聲音導覽整合到瀏覽器中，讓參觀停留時間增加 2.7 倍。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section capabilities">
+      <div class="section-heading" data-animate>
+        <span class="section-kicker">03</span>
+        <h2 data-i18n="capTitle">能力組合</h2>
+      </div>
+      <div class="capability-list">
+        <div class="capability-row" data-animate>
+          <span data-i18n="capOne">產品策略與使用者研究</span>
+          <div><i style="width: 92%"></i></div>
+        </div>
+        <div class="capability-row" data-animate>
+          <span data-i18n="capTwo">視覺系統與品牌敘事</span>
+          <div><i style="width: 88%"></i></div>
+        </div>
+        <div class="capability-row" data-animate>
+          <span data-i18n="capThree">HTML / CSS / JavaScript</span>
+          <div><i style="width: 94%"></i></div>
+        </div>
+        <div class="capability-row" data-animate>
+          <span data-i18n="capFour">GSAP 動態體驗設計</span>
+          <div><i style="width: 90%"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card" data-animate>
+        <span class="section-kicker">04</span>
+        <h2 data-i18n="contactTitle">聯絡我</h2>
+        <p data-i18n="contactBody">想聊品牌網站、互動履歷、作品集或一個還沒被命名的點子，都可以從這裡開始。</p>
+        <div class="contact-lines">
+          <a href="mailto:e.huang@example.com">e.huang@example.com</a>
+          <a href="tel:+886912888520">+886 912 888 520</a>
+          <span data-i18n="contactPlace">台北市大安區 / 可遠端合作</span>
+        </div>
+      </div>
+      <div class="social-panel" data-animate>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Behance">Behance</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Threads">Threads</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
